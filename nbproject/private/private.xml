@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/zero1/Documents/NetBeansProjects/StudentCourseEnrollmentSystemJPA/src/models/Student.java</file>
+            <file>file:/C:/Users/zero1/Documents/NetBeansProjects/StudentCourseEnrollmentSystemJPA/src/models/Enrollment.java</file>
+            <file>file:/C:/Users/zero1/Documents/NetBeansProjects/StudentCourseEnrollmentSystemJPA/src/dao/CourseDAO.java</file>
+            <file>file:/C:/Users/zero1/Documents/NetBeansProjects/StudentCourseEnrollmentSystemJPA/src/views/Enrollment.fxml</file>
+            <file>file:/C:/Users/zero1/Documents/NetBeansProjects/StudentCourseEnrollmentSystemJPA/src/models/Course.java</file>
+            <file>file:/C:/Users/zero1/Documents/NetBeansProjects/StudentCourseEnrollmentSystemJPA/src/dao/EnrollmentDAO.java</file>
+            <file>file:/C:/Users/zero1/Documents/NetBeansProjects/StudentCourseEnrollmentSystemJPA/src/styles/EnrollmentStyle.css</file>
+            <file>file:/C:/Users/zero1/Documents/NetBeansProjects/StudentCourseEnrollmentSystemJPA/src/dao/StudentDAO.java</file>
+            <file>file:/C:/Users/zero1/Documents/NetBeansProjects/StudentCourseEnrollmentSystemJPA/src/controllers/EnrollmentController.java</file>
+            <file>file:/C:/Users/zero1/Documents/NetBeansProjects/StudentCourseEnrollmentSystemJPA/src/META-INF/persistence.xml</file>
+            <file>file:/C:/Users/zero1/Documents/NetBeansProjects/StudentCourseEnrollmentSystemJPA/src/app/Main.java</file>
+            <file>file:/C:/Users/zero1/Documents/NetBeansProjects/StudentCourseEnrollmentSystemJPA/src/config/JPAUtil.java</file>
+        </group>
+    </open-files>
+</project-private>
